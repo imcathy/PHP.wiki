@@ -206,14 +206,19 @@ Returns true if $x is less than or equal to $y
 ## (3) 대입연산자
 1)x = y
 The left operand gets set to the value of the expression on the right
+
 2) x += y
 x = x + y
+
 3) x -= y
 x = x - y
+
 4)x *= y
 x = x * y
+
 5)x /= y
 x = x / y
+
 6) x %= y
 x = x % y
 
@@ -222,3 +227,35 @@ x = x % y
 --$x / $x-- (증감 연산자) : 변수값에서  -1
 
 ## (5) 논리 연산자
+$x=true; $y=false
+
+1) and : 논리식이 모두 참이면 참을 반환함. (AND 연산)
+$x and $y  false 
+
+2) or : 논리식 중에서 하나라도 참이면 참을 반환함. (OR 연산)
+$x or $y true
+
+3) xor : 논리식이 서로 다르면 참을 반환함. (XOR 연산)
+$x xor $y true
+
+4) && : 논리식이 모두 참이면 참을 반환함. (AND 연산)
+$x && $y false 
+
+5) || : 논리식 중에서 하나라도 참이면 참을 반환함. (OR 연산)
+$x || $y true
+
+6) ! : 논리식의 결과가 참이면 거짓을, 거짓이면 참을 반환함. (NOT 연산)
+!$x false 
+
+## (6) 문자열 연산자
+$str="Hello"; $str2="World!"
+
+1) . 
+$str1.$str2 -> Hello World!
+
+2).=
+$str1 .= $str2
+$str1 -> Hello World!
+
+## (7) 결합 연산자 
+- 결합 연산자로 두 값을 비교하여 0, 1, -1 반환 
