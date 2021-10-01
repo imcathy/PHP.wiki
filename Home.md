@@ -401,3 +401,14 @@ $x[5]="abc"
 ## (4) Keynames array 
 - Associative arrays 
 - 배열을 저장할 때 key와 value를 함께 저장하는 방법
+```
+$fruit["사과"] = 2000;
+$fruit["귤"] = 1000;
+$fruit["배"] = 5000;
+
+$fruit = array(
+	"사과" => 2000;
+	"귤" => 1000;
+	"배" => 5000;
+);
+```
