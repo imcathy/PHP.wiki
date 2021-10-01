@@ -378,3 +378,26 @@ while(true){...}
 
 for(;;){...}
 ```
+
+# 7. 배열
+## (1) 배열이란? 
+- 하나의 변수 이름으로 여러 개의 데이터를 나열해서 대입하여 관리하는 것
+## (2) 배열의 종류 
+- Indexed array : 숫자로 인덱스를 관리하는 배열 
+- Keynames array : 각 키가 고유 한 값을 갖는 배열 
+- Multiple array : 하나 이상의 배열이 포함된 배열
+## (3) Indexed array 
+- 인덱스로 값을 관리하는 배열 
+```
+$x=array(50,40,60,8,6,"abc");
+$x[0]=50
+$x[1]=40
+$x[2]=60
+$x[3]=8
+$x[4]=6
+$x[5]="abc"
+
+```
+## (4) Keynames array 
+- Associative arrays 
+- 배열을 저장할 때 key와 value를 함께 저장하는 방법
