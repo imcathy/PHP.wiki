@@ -358,3 +358,23 @@ do {
 The number is 2
 The number is 3
 The number is 4
+
+```
+for($i=1;$i<=3;$i++){
+	echo "The number is " .$i"."<br />";
+}
+```
+-->
+The number is 1
+The number is 2
+The number is 3
+
+## (2) 추가 키워드
+- break : 구문 중단
+- continue : 구문 반복진행
+- 무한루프
+```
+while(true){...}
+
+for(;;){...}
+```
